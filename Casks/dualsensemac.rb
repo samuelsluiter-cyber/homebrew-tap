@@ -1,6 +1,6 @@
 cask "dualsensemac" do
-  version "2.0.0"
-  sha256 "3cba11615e57e6edc1a8ad7a089ba1410d823752eb206f7ef9b1d73e703c8230"
+  version "2.1.0"
+  sha256 "7f31aa5ce62411ba4c623430b36070c84454d16e439fed16f79ab181fb8abb5f"
 
   url "https://github.com/samuelsluiter-cyber/DualSenseMac/releases/download/v#{version}/DualSenseMac-#{version}-macOS-arm64.zip"
   name "DualSenseMac"

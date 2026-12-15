@@ -1,6 +1,6 @@
 cask "pianoflow" do
-  version "1.0.0"
-  sha256 "01feea46e02c25d7c54861f3fa879056090529b425e74bd86de4676059cccb4b"
+  version "1.1.0"
+  sha256 "00c660d1b0ad9b4630b1dfe6744acda64146fe2da50a32ee3000554419bcba21"
 
   url "https://github.com/samuelsluiter-cyber/PianoFlow/releases/download/v#{version}/PianoFlow-#{version}-macOS-arm64.zip"
   name "PianoFlow"

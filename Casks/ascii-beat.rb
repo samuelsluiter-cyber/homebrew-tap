@@ -8,7 +8,7 @@ cask "ascii-beat" do
   homepage "https://github.com/samuelsluiter-cyber/ascii-beat"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on formula: "samuelsluiter-cyber/tap/ascii-beat"
 
   app "ascii.beat.app"
